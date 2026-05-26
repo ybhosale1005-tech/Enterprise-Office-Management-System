@@ -14,3 +14,22 @@ mongoose.connect(process.env.MONGO_URI)
 .then(()=> console.log("DB Connected"))
 .catch(err=> console.log(err));
 app.listen(5000,()=> console.log("Server running"));
+app serevr running 
+import console.log("DB Conneceted")
+import dotevn from express.json();
+const mongoose= require("mongoose");
+mongoose.connect("mongodb:)
+catch(err=>console.log(err); 
+.then(()=>console.log("DB Connected"))
+dotenv.config();
+import taskRoutes from"./express
+mongoose express from express 
+const app=express();
+app.use(cors());
+app.listen(5000,()=> console.log("DB Connected));
+app.use import express from express
+import cors from cors 
+import authRouthes from modules task.routes.js
+const app=express();
+import authRoutes from"./modules/auth
+dotenv.config connect 
